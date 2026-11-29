@@ -1,0 +1,8 @@
+# Publish-Subscribe Messaging System
+#
+# No third-party packages are needed. The project uses only the Python
+# standard library (socket, threading, sqlite3, json, unittest, argparse).
+#
+# Python 3.8 or newer is required; the project was developed and tested on
+# Python 3.12. "pip install -r requirements.txt" installs nothing and is safe
+# to run.
